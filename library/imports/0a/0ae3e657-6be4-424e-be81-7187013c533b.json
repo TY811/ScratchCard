@@ -1,0 +1,29 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "btn_showword",
+    "texture": "7ab7d020-228b-4df0-a248-8c8e34ac52eb",
+    "atlas": "bf84513f-23e1-4644-a127-a753c41cd1ad",
+    "rect": [
+      718,
+      424,
+      60,
+      63
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      60,
+      63
+    ],
+    "rotated": 1,
+    "capInsets": [
+      13,
+      12,
+      13,
+      15
+    ]
+  }
+}

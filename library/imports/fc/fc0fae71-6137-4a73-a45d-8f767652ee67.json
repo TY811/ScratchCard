@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "btn_green",
+    "texture": "7ab7d020-228b-4df0-a248-8c8e34ac52eb",
+    "atlas": "bf84513f-23e1-4644-a127-a753c41cd1ad",
+    "rect": [
+      515,
+      397,
+      145,
+      71
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      145,
+      71
+    ],
+    "capInsets": [
+      21,
+      16,
+      24,
+      30
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "__type__": "cc.SpriteAtlas",
+  "_name": "res.plist",
+  "_objFlags": 0,
+  "_native": "",
+  "_spriteFrames": {
+    "box_bg": {
+      "__uuid__": "219840b2-18c1-4c0c-b7de-60be1d346e75"
+    },
+    "btn_green": {
+      "__uuid__": "fc0fae71-6137-4a73-a45d-8f767652ee67"
+    },
+    "btn_share": {
+      "__uuid__": "2fc9c24a-ed85-47b2-a4fc-c80bd9dd83b7"
+    },
+    "btn_showword": {
+      "__uuid__": "0ae3e657-6be4-424e-be81-7187013c533b"
+    },
+    "btn_yellow": {
+      "__uuid__": "480ca005-35e3-434c-8aec-63d9694e3149"
+    },
+    "close": {
+      "__uuid__": "40841f70-5c7d-45a5-b3e2-c75ea4679029"
+    },
+    "cloud1": {
+      "__uuid__": "45233675-b3b0-4f27-b954-ebfc6bd3a686"
+    },
+    "cloud2": {
+      "__uuid__": "9915b58a-116b-4a57-ac1a-2dfde2980e2a"
+    },
+    "fan": {
+      "__uuid__": "0e2e990c-5d03-4307-8b94-039a1f58fa32"
+    },
+    "left": {
+      "__uuid__": "69129392-8be5-4835-812c-b797344cc529"
+    },
+    "lock": {
+      "__uuid__": "0099c533-7852-4c85-a072-87c99b7d9f6e"
+    },
+    "meadow": {
+      "__uuid__": "657aecfb-80e8-4275-bf8e-81da31b183d5"
+    },
+    "mill": {
+      "__uuid__": "a5e1fe5d-604b-4e24-9fc5-34c57ed77b18"
+    },
+    "mole": {
+      "__uuid__": "5169ec2f-8a51-4253-87fc-38302c6b7c5d"
+    },
+    "sky": {
+      "__uuid__": "c26d672e-1cfc-4688-8e41-3db13e59b486"
+    },
+    "sun": {
+      "__uuid__": "0c998fe3-5c7d-4558-8a39-9199896c05d5"
+    },
+    "sunshine": {
+      "__uuid__": "60098470-b68a-4aca-a51d-6f90192b9376"
+    },
+    "tree": {
+      "__uuid__": "50323515-4e29-434a-bb4a-e5e90873a7ed"
+    },
+    "word": {
+      "__uuid__": "eb3c49fc-39de-4617-8c51-41773ec0ac4c"
+    }
+  }
+}

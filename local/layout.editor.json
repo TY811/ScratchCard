@@ -1,0 +1,102 @@
+{
+  "version": "1.1.1",
+  "windows": {
+    "main": {
+      "main": true,
+      "url": "app://editor/index.html",
+      "windowType": "dockable",
+      "x": -8,
+      "y": -8,
+      "width": 1936,
+      "height": 1056,
+      "layout": {
+        "type": "dock-h",
+        "children": [
+          {
+            "width": 442,
+            "height": 938,
+            "type": "dock-v",
+            "children": [
+              {
+                "width": 442,
+                "height": 427,
+                "type": "panel",
+                "active": 0,
+                "children": [
+                  "hierarchy"
+                ]
+              },
+              {
+                "width": 442,
+                "height": 508,
+                "type": "panel",
+                "active": 0,
+                "children": [
+                  "assets"
+                ]
+              }
+            ]
+          },
+          {
+            "width": 1168,
+            "height": 938,
+            "type": "dock-v",
+            "children": [
+              {
+                "width": 1168,
+                "height": 606,
+                "type": "panel",
+                "active": 0,
+                "children": [
+                  "scene",
+                  "builder"
+                ]
+              },
+              {
+                "width": 1168,
+                "height": 329,
+                "type": "panel",
+                "active": 0,
+                "children": [
+                  "console",
+                  "game-window"
+                ]
+              }
+            ]
+          },
+          {
+            "width": 304,
+            "height": 938,
+            "type": "panel",
+            "active": 0,
+            "children": [
+              "inspector"
+            ]
+          }
+        ]
+      },
+      "panels": [
+        "hierarchy",
+        "assets",
+        "inspector",
+        "scene",
+        "builder",
+        "console",
+        "game-window"
+      ]
+    },
+    " common-asset-worker-worker": {}
+  },
+  "panels": {
+    "builder": {
+      "x": 590,
+      "y": 116,
+      "width": 500,
+      "height": 722
+    }
+  },
+  "panelLabelWidth": {
+    "builder": null,
+    "inspector": null
+  }
+}

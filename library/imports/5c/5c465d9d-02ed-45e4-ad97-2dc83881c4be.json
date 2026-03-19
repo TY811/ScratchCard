@@ -1,0 +1,29 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "cloud2",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 8,
+  "sample": 60,
+  "speed": 1,
+  "wrapMode": "2",
+  "curveData": {
+    "props": {
+      "x": [
+        {
+          "frame": 0,
+          "value": 841
+        },
+        {
+          "frame": 6.416666666666667,
+          "value": -403.35382999973876
+        },
+        {
+          "frame": 8,
+          "value": -711
+        }
+      ]
+    }
+  },
+  "events": []
+}
